@@ -1,0 +1,95 @@
+body {
+  font-family: "Segoe UI", sans-serif;
+  background-color: #f7e7ce;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Encabezado */
+header {
+  background-color: #c2c5aa;
+  text-align: center;
+  padding: 20px;
+  color: #333;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+}
+
+header h2 {
+  margin-top: 10px;
+  font-weight: normal;
+  font-size: 1.5em;
+}
+
+/* Navegación */
+nav {
+  background-color: #8a9a5b;
+  padding: 10px;
+  text-align: center;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+nav li {
+  display: inline;
+  margin: 0 15px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #f7e7ce;
+  font-weight: bold;
+}
+
+/* Secciones */
+section {
+  padding: 20px;
+  border-bottom: 1px solid #a58c7f;
+}
+
+section h2 {
+  color: #8a9a5b;
+}
+
+/* Aside */
+aside {
+  background-color: #f5f5dc;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+}
+
+/* Imágenes y videos */
+img,
+video {
+  display: block;
+  margin: 10px auto;
+  border-radius: 8px;
+}
+
+.mascotas {
+  display: flex;
+  justify-content: center;
+  gap: 15px; /* espacio entre las imágenes */
+  flex-wrap: wrap; /* por si el espacio es chico en pantallas pequeñas */
+}
+
+.mascotas img {
+  border-radius: 10px;
+}
+
+/* Footer */
+footer {
+  background-color: #c2c5aa;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
